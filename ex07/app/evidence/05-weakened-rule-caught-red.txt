@@ -1,0 +1,46 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (143.181809ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (5.452795ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (10.889878ms)
+✔ hai lịch liền kề đều được nhận (7.325614ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (11.072229ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (4.628383ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (6.697483ms)
+✔ hủy lịch không tồn tại trả 404 (1.8675ms)
+✔ T1: cùng một người không được đặt hai phòng khác nhau cùng khung giờ (144.526191ms)
+✔ T2: cùng một người đặt hai lịch liền kề ở hai phòng khác nhau thì được (9.84ms)
+✔ T3: lịch đã hủy không chặn người đó đặt phòng khác cùng giờ (15.313294ms)
+✔ T4: hai người khác nhau đặt hai phòng khác nhau cùng giờ vẫn được (4.869057ms)
+✔ T5: đặt lặp hằng tuần vướng lịch cá nhân ở phòng khác sẽ báo tuần trùng và chỉ lưu tuần trống khi bỏ qua tuần trùng (8.903833ms)
+✖ T6: cùng người đặt chồng một phần giờ (khác giờ bắt đầu) ở phòng khác vẫn bị từ chối (6.129606ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 13
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 358.465646
+
+✖ failing tests:
+
+test at tests/one-room-per-person.test.js:148:1
+✖ T6: cùng người đặt chồng một phần giờ (khác giờ bắt đầu) ở phòng khác vẫn bị từ chối (6.129606ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  201 !== 409
+  
+      at TestContext.<anonymous> (file:///home/nguyen-son-minh/Downloads/ss11/ex07/app/tests/one-room-per-person.test.js:167:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 201,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,63 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (109.760344ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (2.991101ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (4.913114ms)
+✔ hai lịch liền kề đều được nhận (3.01786ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (5.81169ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (1.768203ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (5.095433ms)
+✔ hủy lịch không tồn tại trả 404 (1.109987ms)
+✔ T1: hủy lịch trong tương lai thì được (99.805582ms)
+✖ T2: hủy lịch đã bắt đầu hoặc đã qua thì bị từ chối (409), lịch vẫn Đã đặt (6.341351ms)
+✖ T3: "Hủy các buổi còn lại" chỉ hủy những buổi chưa bắt đầu (14.242007ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 9
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 195.485458
+
+✖ failing tests:
+
+test at tests/cancel-past-booking.test.js:30:1
+✖ T2: hủy lịch đã bắt đầu hoặc đã qua thì bị từ chối (409), lịch vẫn Đã đặt (6.341351ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///home/nguyen-son-minh/Downloads/ss11/ex06/app/tests/cancel-past-booking.test.js:36:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/cancel-past-booking.test.js:42:1
+✖ T3: "Hủy các buổi còn lại" chỉ hủy những buổi chưa bắt đầu (14.242007ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'cancelled'
+  - 'booked'
+  
+      at TestContext.<anonymous> (file:///home/nguyen-son-minh/Downloads/ss11/ex06/app/tests/cancel-past-booking.test.js:66:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'cancelled',
+    expected: 'booked',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

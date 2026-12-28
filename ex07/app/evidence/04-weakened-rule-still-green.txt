@@ -1,0 +1,25 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (175.256317ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (11.20048ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (18.642313ms)
+✔ hai lịch liền kề đều được nhận (20.377281ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (21.708092ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (6.099256ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (8.501947ms)
+✔ hủy lịch không tồn tại trả 404 (2.607695ms)
+✔ T1: cùng một người không được đặt hai phòng khác nhau cùng khung giờ (178.533943ms)
+✔ T2: cùng một người đặt hai lịch liền kề ở hai phòng khác nhau thì được (21.380707ms)
+✔ T3: lịch đã hủy không chặn người đó đặt phòng khác cùng giờ (38.034987ms)
+✔ T4: hai người khác nhau đặt hai phòng khác nhau cùng giờ vẫn được (11.929263ms)
+✔ T5: đặt lặp hằng tuần vướng lịch cá nhân ở phòng khác sẽ báo tuần trùng và chỉ lưu tuần trống khi bỏ qua tuần trùng (12.215711ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 371.182038

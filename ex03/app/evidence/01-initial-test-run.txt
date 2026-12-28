@@ -1,0 +1,47 @@
+
+> test
+> node --test
+
+node:internal/modules/esm/resolve:272
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/nguyen-son-minh/Downloads/ss11/ex03/app/tests/support/server.js' imported from /home/nguyen-son-minh/Downloads/ss11/ex03/app/tests/blank-title.test.js
+    at finalizeResolution (node:internal/modules/esm/resolve:272:11)
+    at moduleResolve (node:internal/modules/esm/resolve:879:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)
+    at #resolve (node:internal/modules/esm/loader:687:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:381:17) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/nguyen-son-minh/Downloads/ss11/ex03/app/tests/support/server.js'
+}
+
+Node.js v24.22.2
+✖ tests/blank-title.test.js (31.922256ms)
+✔ đặt được một lịch hợp lệ (104.332773ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (2.519772ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (4.498411ms)
+✔ hai lịch liền kề đều được nhận (3.917115ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (5.295894ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (2.090517ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (4.14173ms)
+✔ hủy lịch không tồn tại trả 404 (1.044467ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 194.068752
+
+✖ failing tests:
+
+test at tests/blank-title.test.js:1:1
+✖ tests/blank-title.test.js (31.922256ms)
+  'test failed'

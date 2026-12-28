@@ -1,0 +1,63 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (112.614139ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (6.176791ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (7.458087ms)
+✔ hai lịch liền kề đều được nhận (5.56013ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (7.769803ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (2.760311ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (8.138714ms)
+✔ hủy lịch không tồn tại trả 404 (2.707694ms)
+✖ T1: cùng một người không được đặt hai phòng khác nhau cùng khung giờ (107.306192ms)
+✔ T2: cùng một người đặt hai lịch liền kề ở hai phòng khác nhau thì được (8.307268ms)
+✔ T3: lịch đã hủy không chặn người đó đặt phòng khác cùng giờ (16.712015ms)
+✔ T4: hai người khác nhau đặt hai phòng khác nhau cùng giờ vẫn được (5.844628ms)
+✖ T5: đặt lặp hằng tuần vướng lịch cá nhân ở phòng khác sẽ báo tuần trùng và chỉ lưu tuần trống khi bỏ qua tuần trùng (6.133957ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 11
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 240.234304
+
+✖ failing tests:
+
+test at tests/one-room-per-person.test.js:9:1
+✖ T1: cùng một người không được đặt hai phòng khác nhau cùng khung giờ (107.306192ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  201 !== 409
+  
+      at TestContext.<anonymous> (file:///home/nguyen-son-minh/Downloads/ss11/ex07/app/tests/one-room-per-person.test.js:28:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 201,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/one-room-per-person.test.js:104:1
+✖ T5: đặt lặp hằng tuần vướng lịch cá nhân ở phòng khác sẽ báo tuần trùng và chỉ lưu tuần trống khi bỏ qua tuần trùng (6.133957ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  201 !== 409
+  
+      at TestContext.<anonymous> (file:///home/nguyen-son-minh/Downloads/ss11/ex07/app/tests/one-room-per-person.test.js:125:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 201,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
